@@ -1,5 +1,6 @@
 Cada integrante agrega UNA linea: haz clic al final de una linea vacia y escribe tu nombre y lo que hiciste.
 David Ibarra (@Vadid03) - Carga inicial de la carpeta api (main.py, requirements.txt y APORTES_API.txt) en el repositorio.
+Adrián Punina - Verificación de conexión automática de main.py con data/indicadores_g03.csv y validación de endpoints.
 
 
 
