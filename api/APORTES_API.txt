@@ -2,6 +2,6 @@ Cada integrante agrega UNA linea: haz clic al final de una linea vacia y escribe
 David Ibarra (@Vadid03) - Carga inicial de la carpeta api (main.py, requirements.txt y APORTES_API.txt) en el repositorio.
 Adrián Punina - Verificación de conexión automática de main.py con data/indicadores_g03.csv y validación de endpoints.
 Ariel Tapia - Revisión de rutas GET, parámetros de consulta y códigos de respuesta HTTP (200, 404, 422).
-
+Micaela Samaniego - Ejecución de pruebas automatizadas de la API en Google Colab para el grupo g03.
 
 
