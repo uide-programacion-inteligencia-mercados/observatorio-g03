@@ -217,3 +217,8 @@
 {"momento_utc": "2026-12-04T19:42:43+00:00", "corrida": "47411078146", "equipo": "g03", "nivel": "INFO", "evento": "NV.SRV.TOTL.KD.ZG: recibido"}
 {"momento_utc": "2026-12-04T19:42:43+00:00", "corrida": "47411078146", "equipo": "g03", "nivel": "INFO", "evento": "datos aprobados y guardados", "filas": 22, "archivo": "data/indicadores_g03.csv"}
 {"momento_utc": "2026-12-04T19:42:45+00:00", "corrida": "47411078146", "equipo": "g03", "nivel": "INFO", "evento": "informe PDF generado", "archivo": "reports/informe_g03.pdf", "paginas": 2, "kb": 70}
+{"momento_utc": "2026-12-05T19:13:59+00:00", "corrida": "47558360548", "equipo": "g03", "nivel": "INFO", "evento": "inicio de la corrida", "simulacro": false}
+{"momento_utc": "2026-12-05T19:14:00+00:00", "corrida": "47558360548", "equipo": "g03", "nivel": "INFO", "evento": "NY.GDP.MKTP.KD.ZG: recibido"}
+{"momento_utc": "2026-12-05T19:14:00+00:00", "corrida": "47558360548", "equipo": "g03", "nivel": "INFO", "evento": "NV.SRV.TOTL.KD.ZG: recibido"}
+{"momento_utc": "2026-12-05T19:14:00+00:00", "corrida": "47558360548", "equipo": "g03", "nivel": "INFO", "evento": "datos aprobados y guardados", "filas": 22, "archivo": "data/indicadores_g03.csv"}
+{"momento_utc": "2026-12-05T19:14:01+00:00", "corrida": "47558360548", "equipo": "g03", "nivel": "INFO", "evento": "informe PDF generado", "archivo": "reports/informe_g03.pdf", "paginas": 2, "kb": 70}
