@@ -8,7 +8,7 @@ Emily Ruiz
 David Ibarra
 Jaime Tapia
 ## La pregunta que responde nuestro observatorio
-¿Cómo ha variado la recaudación tributaria del SRI por actividad económica en Ecuador durante el período analizado y cómo se compara con la evolución del PIB y del sector servicios?
+¿Qué sectores económicos lideran el dinamismo fiscal en Ecuador al crecer en recaudación del SRI por encima del ritmo del PIB y del sector servicios (Banco Mundial)?
 
 ## De dónde viene cada dato
 Se completa en la tarea «Dos fuentes entrando».
