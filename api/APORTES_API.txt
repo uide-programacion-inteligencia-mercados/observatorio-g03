@@ -1,5 +1,5 @@
 Cada integrante agrega UNA linea: haz clic al final de una linea vacia y escribe tu nombre y lo que hiciste.
-[JAIME ARIEL TAPIA CEVALLOS] - Carga de la API al repositorio G03 y comprobación de su funcionamiento en Google Colab.
+(JAIME ARIEL TAPIA CEVALLOS) Ejecución y validación de la API del observatorio G03 en Google Colab, comprobación de los códigos de respuesta HTTP y análisis de la variación del indicador de crecimiento de los servicios entre 2015 y 2025.
 
 
 
