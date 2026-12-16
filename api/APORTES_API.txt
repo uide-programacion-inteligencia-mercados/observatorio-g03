@@ -1,4 +1,5 @@
 Cada integrante agrega UNA linea: haz clic al final de una linea vacia y escribe tu nombre y lo que hiciste.
+[JAIME ARIEL TAPIA CEVALLOS] - Carga de la API al repositorio G03 y comprobación de su funcionamiento en Google Colab.
 
 
 
