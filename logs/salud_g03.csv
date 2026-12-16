@@ -50,3 +50,4 @@ fecha_utc,corrida,estado,motivo,filas,segundos
 2026-12-13T02:50:49+00:00,49058412442,verde,todo bien,22,2.9
 2026-12-14T02:27:35+00:00,49198505390,verde,todo bien,22,2.9
 2026-12-15T08:39:25+00:00,49499079601,rojo,"la fuente falló: NV.SRV.TOTL.KD.ZG: no contestó después de 4 intentos (HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30))",0,134.3
+2026-12-16T05:00:29+00:00,49722741582,verde,todo bien,22,1.4
