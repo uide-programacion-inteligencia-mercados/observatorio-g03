@@ -53,3 +53,4 @@ fecha_utc,corrida,estado,motivo,filas,segundos
 2026-12-16T05:00:29+00:00,49722741582,verde,todo bien,22,1.4
 2026-12-16T20:16:27+00:00,49894664717,rojo,la fuente falló: NV.SRV.TOTL.KD.ZG: no contestó después de 4 intentos (502 Server Error: Bad Gateway for url: https://api.worldbank.org/v2/country/ECU/indicator/NV.SRV.TOTL.KD.ZG?format=json&date=2015:2025&per_page=100),0,14.8
 2026-12-16T22:58:35+00:00,49926379422,verde,todo bien,22,31.1
+2026-12-17T17:12:38+00:00,50110688177,verde,todo bien,22,2.4
